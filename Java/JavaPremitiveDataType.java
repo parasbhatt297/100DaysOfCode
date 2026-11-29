@@ -21,5 +21,10 @@ public class JavaPremitiveDataType {
         // long val = 10.5 + 12L             //Compilation Error
         long val = (long)(10.5+12L);
         System.out.println(val);
+        // float valf = 10.5 ;                  //Compilation Error
+        float valf = 10.5f ;
+       System.out.println(valf);
+    
+       // Most Safe Data Type is int and double in most cases they don't give erorr
     }
 }
