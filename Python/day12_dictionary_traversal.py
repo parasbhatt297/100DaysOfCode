@@ -15,4 +15,3 @@ for key in mp:
     print(key)
 
 #traverse both
-for 
